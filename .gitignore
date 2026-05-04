@@ -1,0 +1,7 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+output_videos/
+*.mp4
+.DS_Store
